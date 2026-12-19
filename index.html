@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Question 1
+const student1 = {
+    name: "Ali",
+    age: 20,
+    major: "Computer Science",
+    grade: "A"
+}
+
+console.log(student1.name);
+console.log(student1["age"])
+console.log(student1.major)
+console.log(student1["grade"])
+
+//Question 2
+const car = {
+    brand: "Toyota",
+    model: "Corolla",
+    color: "Blue",
+    year: 2023
+}
+
+console.log(car.brand)
+console.log(car.model)
+
+//Question 3
+const book = {
+    title: "The Great Gatsby",
+    author: "F. Scott Fitzgerald",
+    pages: 180,
+    genre: "Fiction"
+}
+
+console.log(book["title"])
+console.log(book["author"])
+
+
+// Question 4
+const student2= {
+    name: "Ali",
+    age: 20,
+    major: "Computer Science",
+    grade: "B"
+}
+
+student2.age = 21;
+student2.grade = "A"
+
+console.log(student2)
+
+//Question 5
+const customer = {
+    name: "Hodan",
+    phone: "0612345678",
+    city: "Mogadishu"
+}
+
+customer["city"] = "Hargeisa"
+
+console.log(customer)
+
+// Question 6
+const student3 = {
+    name: "Amina",
+    major: "Data Science"
+}
+
+student3.nationality = "Somali"
+student3["phoneNumber"] = "0615555555"
+
+console.log(student3)
+
+// Question 7
+const student4 = {
+    name: "cali",
+    age: 22,
+    major: "Information Technology",
+
+    greet: function() {
+        console.log("Hello, my name is", this.name);
+    }
+}
+
+student4.greet()
+
+
+// Question 8
+const bankAccount = {
+    holderName: "Mohamed",
+    balance: 2500,
+
+    showBalance: function() {
+        console.log(this.holderName, "has a balance of $"+ this.balance);
+    }
+}
+
+bankAccount.showBalance()
+
+
+// Question 9
+const product = {
+    name: "Laptop",
+    price: 750,
+    quantity: 10,
+
+    calculateTotal: function() {
+        return this.price * this.quantity
+    }
+}
+
+console.log("The total cost is:",product.calculateTotal())
+
+
+// Question 10
+const employee = {
+    name: "Fatima",
+    position: "Developer",
+    department: "IT",
+    salary: 900
+}
+
+for (let key in employee) {
+    console.log(key + ": " + employee[key])
+}
+
+
+// Question 11
+const student5 = {
+    name: "Hassan",
+    age: 21,
+    major: "Computer Science",
+    grade: "A"
+
+    
+}
+
+Object.keys(student5).forEach(function(key){
+    console.log(key)
+})
+
+
+
+// Question 12
+const student6 = {
+    name: "Maryan",
+    age: 20,
+    major: "Data Science",
+    grade: "B"
+}
+
+Object.values(student6).forEach((value)=>{
+    console.log(value)
+})
+
+
+// Question 13
+const product1 = {
+    name: "Phone",
+    price: 350,
+    category: "Electronics",
+    stock: 20
+}
+
+Object.entries(product1).forEach(function ([key,value]){
+    console.log(key + ":", value)
+})
+
+
+// Question 14
+const student7 = {
+    name: "Ahmed",
+    age: 21,
+    major: "Computer Science",
+    courses: ["JavaScript", "Python", "SQL"]
+}
+
+console.log(student7.name);
+console.log(student7.courses);
+
+
+// Question 15
+const employee1 = {
+    name: "Hodan",
+    position: "Data Analyst",
+    skills: ["Python", "SQL", "Excel", "Power BI"]
+}
+
+console.log(employee1.name)
+console.log(employee1.skills)
+
+// Question 16
+const restaurant = {
+    name: "Hodan Restaurant",
+    location: "Mogadishu",
+    menu: ["Rice", "Pasta", "Chicken", "Fish"]
+}
+
+console.log(restaurant.name)
+console.log(restaurant.menu[0])
+console.log(restaurant.menu[restaurant.menu.length - 1])
+
+// Question 17
+const student8 = {
+    name: "Amina",
+    courses: ["Statistics", "Python", "Machine Learning", "Database"]
+}
+
+student8.courses.push("NLP")
+student8.courses[3] = "SQL"
+
+console.log(student8);
+
+// Question 18
+const student9 = {
+    name: "Abdullahi",
+
+    address: {
+        city: "Mogadishu",
+        district: "Hodan",
+        street: "Makaar"
+    }
+}
+
+console.log(student9.name)
+console.log(student9.address.city)
+
+// Question 19
+const customer1 = {
+    name: "Khadra",
+
+    account: {
+        accountNumber: "ACC5001",
+        accountType: "Savings",
+        balance: 3200
+    }
+}
+
+console.log(customer1.name)
+console.log(customer1.account.balance)
+
+// Question 20
+const employee2 = {
+    name: "Hassan",
+    position: "IT Manager",
+
+    contact: {
+        phone: "0611122334",
+        email: "hassan@company.com"
+    }
+}
+
+employee2.contact.phone = "0612233445"
+
+console.log(employee2.contact)
+
+// Question 21
+const student10 = {
+    name: "Mohamed",
+    studentId: "S001",
+    courses: ["JavaScript", "Database", "Networking"],
+
+    address: {
+        city: "Mogadishu",
+        district: "Wadajir"
+    }
+}
+
+console.log(student10.name)
+console.log(student10.courses[1])
+console.log(student10.address.city)
+
+// Question 22
+const product2 = {
+    name: "Laptop",
+    price: 900,
+    features: ["8GB RAM", "256GB SSD", "Core i5"],
+    supplier: {
+        name: "SomTech",
+        country: "Somalia"
+    }
+};
+
+console.log(product2.name);
+console.log(product2.features);
+console.log(product2.supplier.name);
+
+// Question 23
+function Student(name,age,major){
+    this.name= name
+    this.age=age
+    this.major=major
+}
+
+let firstStudent= new Student("Ali", 20, "Computer Science")
+let secondStudent= new Student("Amina", 22, "Data Science")
+
+console.log(firstStudent)
+console.log(secondStudent)
+
+// Question 24
+class Car{
+    constructor(brand,year){
+        this.brand=brand
+        this.year=year
+    }
+
+    showInfo() {
+        console.log("Brand: ", this.brand)
+        console.log("Year: ", this.year)
+    }
+}
+
+const toyota = new Car("Toyota", 2022)
+const bmw = new Car("BMW", 2024)
+
+toyota.showInfo()
+bmw.showInfo()
+
+// Question 25
+const jsonData = '{"name":"Ahmed","age":21,"major":"Computer Science","courses":["JavaScript","Python","SQL"]}'
+
+const std = JSON.parse(jsonData)
+
+console.log(std.name)
+console.log(std.courses)
+
+std.university = "Jamhuriya University"
+
+const updatedJSON = JSON.stringify(std)
+
+console.log(updatedJSON)
+    </script>
+</body>
+</html>
